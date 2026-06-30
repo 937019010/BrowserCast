@@ -1,0 +1,60 @@
+========================================
+  BrowserCast - 浏览器实时投屏应用
+  使用说明书
+========================================
+
+项目位置:
+  /sdcard/Download/Operit/cleanOnExit/BrowserCast/
+
+应用功能:
+  - 将手机屏幕实时推送到浏览器
+  - 无需在浏览器端安装任何软件
+  - 支持调整帧率和画质
+  - 自动重连机制
+
+编译 APK 的方法:
+
+方法 1: Android Studio（推荐）
+  1. 将 BrowserCast 文件夹拷贝到电脑
+  2. 用 Android Studio 打开
+  3. 点击 Run 按钮
+  4. APK 位置: app/build/outputs/apk/debug/app-debug.apk
+
+方法 2: GitHub Actions（在线编译）
+  1. 创建 GitHub 仓库
+  2. 上传 BrowserCast 文件夹
+  3. 添加 .github/workflows/build.yml
+  4. 推送代码
+  5. 在 Actions 标签页下载 APK
+
+方法 3: Termux（手机上编译）
+  1. 安装 Termux
+  2. 运行 BUILD_IN_TERMUX.sh
+  3. 按提示操作
+
+使用投屏:
+
+手机端:
+  1. 安装 BrowserCast APK
+  2. 打开应用
+  3. 点击"开始投屏"
+  4. 允许屏幕录制权限
+  5. 记录显示的 IP 地址
+
+浏览器端:
+  1. 确保浏览器和手机在同一 Wi-Fi
+  2. 打开浏览器（Chrome/Safari/Edge）
+  3. 访问: http://[手机IP]:9000/cast.html
+     例如: http://192.168.1.100:9000/cast.html
+  4. 实时观看手机屏幕
+
+注意事项:
+  1. 手机和浏览器必须在同一局域网
+  2. 确保端口 9000 未被占用
+  3. 首次使用需要授权屏幕录制
+  4. 建议在同一 Wi-Fi 下使用以获得最佳性能
+
+========================================
+  版本: 1.0.0
+  日期: 2026-06-29
+========================================

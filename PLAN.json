@@ -1,0 +1,8 @@
+{
+  "project_name": "BrowserCast",
+  "package_name": "com.browser.screencast",
+  "app_name": "BrowserCast",
+  "description": "浏览器实时投屏应用",
+  "work_dir": "/sdcard/Download/Operit/cleanOnExit/BrowserCast",
+  "created_at": "2026-06-29T21:35:00Z"
+}
